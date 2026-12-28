@@ -1,17 +1,79 @@
 <!doctype html>
 <html lang="es">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lupa, ayuda para mejorar en League of Legends</title><meta name="description" content="Programa gratis para Windows que te explica en español qué haces mal en League of Legends y cómo mejorarlo.">
-<link rel="icon" href="icono.png"><link rel="stylesheet" href="estilo.css">
-<header><a href="./"><img src="icono.png" alt="">Lupa</a></header>
-<main>
-<section class="hero"><div><h1>Entiende por qué pierdes</h1><p>Lupa mira tus partidas de League of Legends y te dice, en español y sin palabras raras, qué fallo te cuesta más y cómo evitarlo.</p><span class="state">Pendiente de registro en Riot. Todavía no se puede descargar.</span></div>
-<figure><img src="panel.png" width="330" alt="Panel de Lupa: tienes un punto de habilidad, lo más usado es subir la E"><figcaption>El panel que ves al jugar.</figcaption></figure></section>
-<section class="shot"><h2>Lo que usa la mayoría, a la vista</h2><p>Runas, objetos y habilidades del parche actual, con el porcentaje de jugadores que los elige.</p><img src="build.png" alt="Orden de habilidades y objetos más usados con Xayah"></section>
-<section class="shot"><h2>Campeones que encajan con tu equipo</h2><p>La lista cambia con cada campeón que eligen los dos equipos y dice el motivo con números.</p><img src="picks.png" alt="Tres campeones que encajan, con su porcentaje de victorias contra el rival y con tus compañeros"></section>
-<section class="shot"><h2>Tú contra tu rival</h2><p>Mientras carga la partida ves quién gana más de los dos y cuándo, con un plan de tres frases. Para las cinco posiciones. En ARAM, un plan propio.</p><img src="plan.png" alt="Pantalla de carga de Lupa: Xayah contra Jhin, con el plan de la partida"></section>
-<section class="shot"><h2>Guías que se mueven</h2><p>Diez jugadas básicas dibujadas paso a paso, con las de tu posición primero. Lupa te marca las que te hacen falta según tus partidas.</p><img src="guia.png" alt="Guía animada: volver a base sin perder nada"></section>
-<section class="never"><h2>Lo que Lupa no hace</h2><ul><li><b>No juega por ti.</b> Da opciones. Tú decides.</li><li><b>No enseña lo que el juego oculta.</b> Ni nombres ocultos ni tiempos de definitivas enemigas.</li><li><b>No calcula tu MMR.</b> Usa los puntos que Riot te muestra.</li><li><b>No lleva anuncios.</b> Tampoco vende datos ni pide cuenta.</li></ul></section></main>
-<footer><nav><a href="./">Inicio</a><a href="privacidad.html">Privacidad</a><a href="terminos.html">Condiciones de uso</a><a href="https://github.com/xbca/lupa-parches/issues">Contacto</a></nav>
+<title>Lupa: entiende por qué pierdes en League of Legends</title><meta name="description" content="Lupa lee tus partidas de League of Legends, te dice en español qué te cuesta más derrotas y te pide una sola cosa cada vez.">
+<meta name="theme-color" content="#070d15">
+<link rel="icon" href="icono.png"><link rel="preload" href="fonts/banner.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="estilo.css">
+<body class="venta">
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header><a href="./"><img src="icono.png" alt="" width="38" height="38">Lupa</a>
+<nav aria-label="Secciones"><a href="#ayuda">Cómo te ayuda</a><a href="#dentro">Por dentro</a><a href="#optimizar">Optimizar</a><a href="#privacidad">Privacidad</a><a href="#preguntas">Preguntas</a></nav></header>
+<main id="contenido" tabindex="-1">
+
+<section class="portada">
+<h1>Entiende por qué pierdes. <em>Trabaja una sola cosa.</em></h1>
+<div class="portada-pie"><div class="entrada"><p>Lupa es un programa para Windows que lee tus partidas de League of Legends. Te dice en español llano qué te cuesta más derrotas, y te da una única meta para la próxima partida.</p>
+<p class="state">Pendiente de registro en Riot. Todavía no se puede descargar.</p></div>
+<figure><video id="video" src="lupa.mp4" poster="poster.webp" width="1280" height="720" controls muted playsinline preload="metadata" aria-label="Vídeo de Lupa, 20 segundos, sin sonido" aria-describedby="video-texto"></video>
+<figcaption id="video-texto">20 segundos, sin sonido: Lupa encuentra el fallo, te pide una sola cosa, repasa una jugada tuya y te enseña a hacerla. Las partidas del vídeo y de las capturas son inventadas.</figcaption></figure></div>
+</section>
+
+<section id="ayuda" class="fallos">
+<h2>Cometes varios errores. Lupa elige uno.</h2>
+<ul class="muro"><li>Te adentras demasiado</li><li>Se te escapan muchos súbditos</li><li class="uno">Mueres demasiado pronto</li><li>Llegas poco a las peleas</li><li>Juegas a ciegas</li><li>Mueres con oro sin gastar</li><li>Mueres justo antes de los objetivos</li></ul>
+<p class="tras">Lupa compara lo que haces cuando ganas con lo que haces cuando pierdes. Lo que más separa unas partidas de otras se convierte en tu meta. Lo demás espera.</p>
+<ol class="ciclo">
+<li><h3>Antes</h3><p>Tus campeones primero, las runas y los objetos puestos si tú quieres, y tu meta a la vista.</p></li>
+<li><h3>Durante</h3><p>Un panel pequeño con el siguiente objeto y la meta. Avisa solo cuando importa.</p></li>
+<li><h3>Después</h3><p>Meta cumplida o no, y una pregunta sobre la jugada que la rompió. Si la fallas, vuelve otro día.</p></li>
+<li><h3>Cada 20 clasificatorias</h3><p>Lupa comprueba si con esa meta ganas más. Si no, propone otra.</p></li>
+</ol>
+</section>
+
+<section id="dentro" class="dentro">
+<h2>Así es por dentro</h2>
+<article class="toma ancha"><div><h3>Sabes qué arreglar hoy</h3><p>El fallo, por qué te cuesta partidas y tres reglas claras para evitarlo. Nada de paneles llenos de números.</p></div>
+<picture><source media="(max-width: 700px)" srcset="hoy-movil.webp" width="752" height="340"><img src="hoy.webp" width="1400" height="631" alt="Pantalla Hoy: «Mueres demasiado pronto». La única meta es 2 muertes o menos antes del minuto 14, lograda en 7 de 10 partidas, con tres reglas para cumplirla."></picture></article>
+<article class="toma"><div><h3>Aprendes de tu propia jugada</h3><p>Al acabar, Lupa te enseña un momento que importaba y te pregunta qué harías. Respondes, y ves por qué.</p></div>
+<picture><source media="(max-width: 700px)" srcset="partidas-movil.webp" width="560" height="400"><img src="partidas.webp" loading="lazy" width="1140" height="900" alt="Repaso de una partida con Jinx: el mapa con los movimientos y la pregunta «¿Qué harías aquí?» con tres respuestas."></picture></article>
+<article class="toma vuelta"><div><h3>Ves la jugada antes de probarla</h3><p>Guías que se mueven, paso a paso. Las que te hacen falta según tus partidas llevan la marca «Para ti».</p></div>
+<picture><source media="(max-width: 700px)" srcset="guias-movil.webp" width="520" height="450"><img src="guias.webp" loading="lazy" width="1030" height="936" alt="Guía animada «Pegar sin que te peguen»: tú, tu rival y los súbditos en la línea, con cuatro pasos escritos."></picture></article>
+<article class="toma ancha"><div><h3>Eliges campeón con motivos</h3><p>Tus campeones primero, y los que encajan con los dos equipos. Cada uno dice por qué. La decisión es tuya.</p></div>
+<picture><source media="(max-width: 700px)" srcset="seleccion-movil.webp" width="520" height="535"><img src="seleccion.webp" loading="lazy" width="1400" height="869" alt="Selección de campeones: Jinx es la mejor opción porque hace mucho daño y los rivales aguantan mucho. Debajo, otros campeones que encajan."></picture></article>
+</section>
+
+<section id="optimizar" class="optimizar">
+<div class="optimizar-texto"><h2>Pon a punto el PC sin tocar a ciegas</h2>
+<p>Lupa mira los ajustes de Windows, de la gráfica y de LoL. En cada uno lees qué cambia y qué pierdes, y decides tú.</p>
+<ul><li><b>Nada cambia hasta que pulsas.</b> Eliges los ajustes uno a uno.</li><li><b>Se deshace con un botón.</b> Antes guarda una copia de cómo lo tenías.</li><li><b>No toca el proceso del juego.</b> Solo pide a los demás programas que cedan el paso.</li><li><b>Sin números mágicos.</b> Cada PC es distinto, así que Lupa no promete resultados.</li></ul></div>
+<picture><source media="(max-width: 700px)" srcset="optimizar-movil.webp" width="495" height="435"><img src="optimizar.webp" loading="lazy" width="1400" height="747" alt="Pantalla Optimizar con cuatro cambios recomendados. Cada uno explica qué hace y qué pierdes, y hay un botón para dejarlo todo como estaba."></picture>
+</section>
+
+<section id="privacidad" class="privado">
+<h2>Tus partidas se quedan en tu PC</h2>
+<div class="privado-datos"><p><b>Sin cuenta y sin servidor.</b> Tus partidas y ajustes se guardan en una carpeta de tu ordenador. Si la borras, se borra todo.</p>
+<p><b>Para las builds, solo campeones.</b> OP.GG recibe los campeones, la línea y el rango general. Nunca tu nombre ni tu cuenta.</p>
+<p><b>ChatGPT, solo si lo conectas.</b> Recibe un resumen de tus partidas sin tu nombre de jugador, y puedes leerlo antes.</p></div>
+<p><a href="privacidad.html">Lee qué sale de tu ordenador, servicio por servicio</a></p>
+</section>
+
+<section id="preguntas" class="preguntas">
+<h2>Preguntas</h2>
+<div>
+<details open><summary>¿Cuándo podré descargarla?</summary><p>Aún no hay fecha. Lupa está pendiente de registro en Riot y no se puede descargar hasta entonces.</p></details>
+<details><summary>¿Voy a subir de rango?</summary><p>Lupa no lo promete. Te señala el fallo que más te cuesta y comprueba si al trabajarlo ganas más. Jugar, juegas tú.</p></details>
+<details><summary>¿Juega por mí o me da ventaja?</summary><p>No. Lupa da opciones y tú decides. No mueve nada en la partida y no enseña lo que el juego oculta: ni nombres ocultos ni tiempos de definitivas enemigas.</p></details>
+<details><summary>¿Vale para mi posición?</summary><p>Sí, para las cinco. Las metas, las guías y los consejos cambian con la posición que juegas.</p></details>
+<details><summary>¿Tengo que conectar ChatGPT?</summary><p>No. Lupa funciona sin él. Si lo conectas, puedes pedirle que analice tus partidas con tu propia cuenta.</p></details>
+<details><summary>¿Funciona en Mac o en el móvil?</summary><p>No. Solo en Windows, en el mismo ordenador en el que juegas.</p></details>
+<details><summary>¿Lleva anuncios?</summary><p>No. Tampoco vende datos.</p></details>
+</div>
+</section>
+</main>
+<footer><nav aria-label="Pie"><a href="./">Inicio</a><a href="privacidad.html">Privacidad</a><a href="terminos.html">Condiciones de uso</a><a href="https://github.com/xbca/lupa-parches/issues">Contacto</a></nav>
 <p lang="en">Lupa isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p></footer>
+<script>
+// Plays by itself once, and never for those who asked for less motion.
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.getElementById('video').play().catch(() => {});
+</script>
 </html>
